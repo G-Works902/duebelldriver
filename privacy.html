@@ -35,7 +35,7 @@
 
   <header>
     <h1><span class="brand">Duebell Driver</span> &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="meta">最終更新日 / Last updated: 2026-11-19 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
+    <div class="meta">最終更新日 / Last updated: 2026-12-18 ・ 発行者 / Publisher: <strong>G-Works</strong></div>
   </header>
 
   <!-- ================= 日本語 ================= -->
@@ -73,9 +73,13 @@
   <p>上記のデータは、本アプリの機能（拘束時間等の判定、期限の管理、表示・設定の復元、共有フォルダでの排他制御と版の確認）を提供する目的にのみ使用します。それ以外の目的では使用しません。</p>
 
   <h3>3. ネットワーク・オンラインサービス</h3>
-  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません。</p>
+  <p>本アプリはインターネットに接続せずに動作します。テレメトリ・利用解析（アナリティクス）・広告・トラッキング・ユーザーアカウントの仕組みを一切含みません（AI アシスタントとの連携は 3b. のとおりです）。</p>
   <p>［ヘルプ］＞［Duebell シリーズのアプリ］から姉妹アプリを選んだときは、そのアプリの Microsoft Store のページを Microsoft Store アプリ（開けないときは既定のブラウザー）で開きます。ページのアドレスには、本アプリから開いたことを示す目印（<code>cid=driverapp</code>）が付き、開発者は Microsoft の集計でその回数だけを知ることができます（個人を特定する情報は含まれません）。［ヘルプ］＞［G-Works のサイト（シリーズのアプリの一覧）］を選んだときは、開発者の製品サイト（<code>https://gworks-site.g-works-902.workers.dev/</code>）を既定のブラウザーで開きます。どちらも利用者が選んだときだけ開き、本アプリからそのページへ情報を送ることはありません。</p>
   <p>Microsoft Store 版では、試用期間とライセンスの確認、および購入を Windows と Microsoft Store の仕組みを通じて行います。これに伴う情報の取り扱いは <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>に従います。本アプリが開発者に情報を送ることはありません。</p>
+
+  <h3>3b. AI 連携（MCP）</h3>
+  <p>本アプリには、AI アシスタント（Claude Desktop など）から台帳を読むための補助プログラム（duebell-driver-mcp.exe）が含まれます。このプログラムは、利用者が自分で AI アシスタントに登録したときだけ、その AI アシスタントによって同じパソコンの中で起動されます。このプログラム自身はインターネットに接続せず、G-Works を含む外部に何も送信しません。</p>
+  <p>このプログラムは、本アプリのデータベース（利用者が引数で指定したもの、または本アプリが最後に開いたもの）を<strong>読み取り専用で</strong>開き、AI アシスタントの問い合わせに応じて、ドライバーの一覧と今月の集計・勤務記録と判定・違反と記入した理由と対策・月次一覧・要対応・期限・計画の計算・明日走れる人・点呼の記録・荷主別の荷待ちと荷役の内容を、同じパソコンの中でその AI アシスタントに返します（台帳を書き換えることはなく、編集のロックも取りません）。運転者台帳の住所・電話番号・生年月日・運転免許の番号は返しません。利用者が AI アシスタントを通じて頼んだときだけ、印刷用 HTML（違反一覧・月次一覧・点呼記録簿・乗務記録・運転者台帳・監査の資料など）を本アプリの書き出しのフォルダ（<code>ドキュメント\DuebellDriver</code> の下、または利用者が引数で指定したフォルダ）に書き出し、AI アシスタントにはファイルの場所だけを返します（同じ名前のファイルは上書きしません）。そのため、AI アシスタントへ返す結果には、ドライバーの氏名・社員番号・所属・年齢・免許の種類・勤務と運転の時刻・車両・乗務距離・荷主と場所の名前・違反の理由と対策・点呼の確認者と酒気帯びの有無・健康状態・期限が含まれることがあります。<strong>AI アシスタントは、利用者とのやり取りや受け取った結果をその提供元（Claude の場合は Anthropic）のサーバーへ送ることがあり、その情報はその提供元の定めに従って扱われます。</strong>G-Works はその情報を受け取りません。ドライバーの情報を AI アシスタントに渡すかどうかは、利用者（事業者）の判断によります。</p>
 
   <h3>4. 第三者への提供</h3>
   <p>本アプリはデータを収集しないため、いかなるデータも第三者へ販売・提供・開示しません。</p>
@@ -136,9 +140,13 @@
   <p>The data is used only to provide the App's functionality (checking working hours, managing deadlines, restoring the display and settings, and locking and version checks for a shared database). It is not used for any other purpose.</p>
 
   <h3>3. Network and online services</h3>
-  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts.</p>
+  <p>The App works without an internet connection. It contains no telemetry, analytics, advertising, tracking or user accounts (for AI assistants, see 3b).</p>
   <p>When you choose one of our other apps under [Help] &gt; [Duebell series apps], the App opens its Microsoft Store page in the Microsoft Store app (or in your default browser if the Store app cannot be opened). The page address carries a tag showing that it was opened from the App (<code>cid=driverapp</code>), so the developer can see in Microsoft's statistics how many times this happened, and nothing that identifies you. When you choose [Help] &gt; [G-Works website], the App opens the developer's product website (<code>https://gworks-site.g-works-902.workers.dev/</code>) in your default browser. Both open only when you choose them, and the App sends no information to these pages.</p>
   <p>In the Microsoft Store version, the trial period, the licence check and purchases are handled by Windows and the Microsoft Store; the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a> applies to that. The App itself never sends information to the developer.</p>
+
+  <h3>3b. AI connection (MCP)</h3>
+  <p>The App includes a helper program (duebell-driver-mcp.exe) that lets AI assistants such as Claude Desktop read the ledger. It runs only when you register it in an AI assistant yourself, started by that assistant on the same PC. The helper itself does not connect to the internet and sends nothing to anyone, G-Works included.</p>
+  <p>The helper opens the App's database (the one given in its arguments, or the one the App opened last) <strong>read-only</strong> and, when the AI assistant asks, returns the drivers with this month's totals, shift records and their judgement, violations with the reasons and measures written for them, the monthly list, items needing attention, deadlines, shift planning figures, who can drive at a given start, roll call records and waiting / handling time per shipper to that assistant on the same PC (it never changes the ledger and never takes the edit lock). It does not return the address, phone number, date of birth or licence number of the driver ledger. Only when you ask through the AI assistant, it writes printable HTML (violation list, monthly list, roll call book, trip records, driver ledger, audit papers and so on) into the App's export folder (under <code>Documents\DuebellDriver</code>, or a folder given in its arguments) and returns only the file's location to the assistant (an existing file is never overwritten). The results returned to the AI assistant may therefore include drivers' names, employee numbers, departments, ages, licence classes, working and driving times, vehicles, distances, names of shippers and places, reasons and measures for violations, roll call checkers, alcohol check results, health conditions and deadlines. <strong>The AI assistant may send your conversation and the results it receives to its provider's servers (Anthropic for Claude), where they are handled under that provider's terms.</strong> G-Works receives none of it. Whether to give driver information to an AI assistant is your (the operator's) decision.</p>
 
   <h3>4. Sharing with third parties</h3>
   <p>Because the App does not collect data, it does not sell, share or disclose any data to third parties.</p>
